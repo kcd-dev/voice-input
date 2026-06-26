@@ -959,28 +959,11 @@ http://127.0.0.1:19000/upload
 - 私有日志
 - API key / token / password
 
-## Star / Trending / 推荐传播点
+## Star History
 
-如果这个项目对你有帮助，欢迎给一个 Star。发布到 GitHub 后，可以把下面的占位地址替换成真实仓库地址。
+如果这个项目对你有帮助，欢迎给一个 Star。
 
-```text
-GitHub repo URL: https://github.com/<your-name>/mason-voice-input
-```
-
-想冲 GitHub Star 或社区推荐时，建议突出这几个点：
-
-- **一句话定位**：macOS 上的轻量语音输入工具，把说话快速变成当前输入框里的文字。
-- **开源友好**：客户端不绑定任何私有后端，不内置私有域名、账号、API Key。
-- **后端自由**：可以接自建 faster-whisper，也可以通过 adapter 接第三方 STT 服务。
-- **体验重点**：本地 VAD 自动断句，先把稳定可用做好，再考虑伪流式或真流式。
-- **适合二次开发**：Go CLI + Swift 热键，结构简单，方便改按键、改接口、改断句策略。
-- **小白可配置**：README 解释了麦克风编号、权限、SSH tunnel、接口格式和常见问题。
-
-<!--
-发布到 GitHub 后，可启用类似下面的 Star History 图片。不要放在 README 首屏，建议保留在文档末尾：
-
-[![Star History Chart](https://api.star-history.com/svg?repos=<your-name>/mason-voice-input&type=Date)](https://www.star-history.com/#<your-name>/mason-voice-input&Date)
--->
+[![Star History Chart](https://api.star-history.com/svg?repos=kcd-dev/voice-input&type=Date)](https://www.star-history.com/#kcd-dev/voice-input&Date)
 
 ## License
 
