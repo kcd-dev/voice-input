@@ -1,0 +1,50 @@
+# secrets / local config
+config.json
+*.local.json
+*.config.local.json
+private/
+*.token
+.env
+.env.*
+*.env
+*.local
+*.secret
+*.secrets
+secrets/
+
+# credentials / certificates
+*.key
+*.pem
+*.p12
+*.pfx
+*.cer
+*.crt
+id_rsa*
+id_ed25519*
+
+# build outputs
+bin/
+dist/
+build/
+*.app
+*.dmg
+*.pkg
+
+# logs / runtime files
+logs/
+*.log
+*.pid
+*.sock
+
+# audio temp / recordings
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.aac
+*.pcm
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
